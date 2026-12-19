@@ -1,0 +1,36 @@
+PLANNING ASEI — V1.0 DEFINITIVE
+Validation utilisateur du 19/12/2026
+
+PWA bureau Vivaldi : 7/7 scénarios validés.
+PWA bureau Chrome : 7/7 scénarios validés.
+Android Nothing Phone : 7/7 scénarios validés.
+Total : 21/21 scénarios déclarés réussis par l'utilisateur.
+
+Scénarios :
+1. Lecture Excel, export complet ICS et import dans l'agenda de test.
+2. Comparaison avec la référence d'export précédente.
+3. Détection d'une activité nouvelle, d'une modification et d'une suppression.
+4. Export et import des seuls nouveaux événements.
+5. Mémorisation de la référence après fermeture et relance.
+6. Refus d'un export de nouveaux événements quand aucun n'est détecté.
+7. Sauvegarde et restauration.
+
+La grille détaillée de 36 contrôles est fournie à titre de référence ; elle
+n'a pas été déclarée point par point comme intégralement exécutée.
+
+Promotion des sources TEST validées : seuls les libellés, le cache PWA,
+le numéro de version Android et la documentation ont été mis à jour.
+Moteurs Excel et ICS, logique de comparaison et sauvegarde inchangés.
+Le nouvel APK n'a pas été compilé ici. Compiler avec la même signature
+et installer par-dessus la version TEST. Ne pas désinstaller l'application.
+
+Pour Chrome et Vivaldi, publier dans le même dépôt GitHub Pages et actualiser
+l'application jusqu'à affichage V1.0 DÉFINITIVE ; ne pas effacer les données du
+site. Vérifier la conservation des dossiers, paramètres et historiques.
+
+Attention : la comparaison porte sur les exports locaux, pas sur l'état réel
+d'Infomaniak. Les modifications et suppressions sont uniquement signalées ;
+aucune synchronisation directe n'est incluse. Ne pas réimporter un export
+complet dans un agenda utilisé sans vérifier le risque de doublons.
+
+Conserver les classeurs, fichiers ICS et sauvegardes hors du dépôt GitHub.

@@ -1,9 +1,9 @@
-Résultats Planning ASEI V1.0 TEST — ................ : .../36
+Résultats Planning ASEI V1.0 DÉFINITIVE — ................ : .../36
 Sur Android / PWA bureau Vivaldi / PWA bureau Chrome, séparément.
 
 1. Installation et démarrage
 [ ] Installation réussie / actualisation cache PWA
-[ ] Affichage V1.0 TEST
+[ ] Affichage V1.0 DÉFINITIVE
 [ ] Démarrage depuis l'icône
 [ ] Autres applications ASEI inchangées
 

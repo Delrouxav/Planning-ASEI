@@ -1,4 +1,4 @@
-PLANNING ASEI — V1.0 TEST
+PLANNING ASEI — V1.0 DÉFINITIVE
 ========================
 
 Application indépendante pour préparer le planning de proximité et les
@@ -15,7 +15,7 @@ INSTALLER LA PWA SUR WINDOWS
 4. Dans GitHub, Settings > Pages, choisis la branche main et le dossier / (root).
    Ouvre ensuite l'adresse HTTPS affichée par GitHub Pages.
 5. Ouvre l'application sous Chrome puis installe-la depuis le navigateur.
-   Répète sous Vivaldi. Vérifie la mention V1.0 TEST.
+   Répète sous Vivaldi. Vérifie la mention V1.0 DÉFINITIVE.
 6. LES CLASSEURS, SAUVEGARDES ET EXPORTS ICS NE DOIVENT PAS ETRE PLACES DANS
    LE DEPOT GITHUB. Garde-les dans tes dossiers locaux autorisés.
    Seuls les fichiers de l'application doivent être publiés.
@@ -102,5 +102,6 @@ période 01/01/2023–31/12/2026, exactement les mêmes dates, horaires et intit
 que l'ancien fichier ICS fourni. L'année 2025 n'est couverte que jusqu'à fin
 novembre dans le classeur fourni et les dates ultérieures à 2026 n'ont pas
 d'activité renseignée. Les tests de logique et les flux JavaScript avec accès
-aux fichiers simulés sont réussis. APK non compilé ici ; installation sur
-Android, PWA sur Chrome/Vivaldi et import réel Infomaniak restent à tester.
+aux fichiers simulés sont réussis. Les trois environnements ont ensuite été déclarés conformes par l'utilisateur
+pour les sept scénarios de validation (21/21). Consulter VALIDATION_V1.0.txt.
+Les sources DÉFINITIVES n'ont pas été recompilées dans cet environnement.

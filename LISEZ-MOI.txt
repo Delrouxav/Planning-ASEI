@@ -1,0 +1,106 @@
+PLANNING ASEI — V1.0 TEST
+========================
+
+Application indépendante pour préparer le planning de proximité et les
+fichiers iCalendar (.ics). Android et PWA utilisent le même moteur de lecture.
+Les quatre autres applications ASEI ne sont pas modifiées. Pas de Supabase.
+
+INSTALLER LA PWA SUR WINDOWS
+---------------------------
+1. Crée un nouveau dépôt GitHub nommé Planning-ASEI.
+2. Décompresse cette archive dans le dossier du dépôt. Les fichiers index.html,
+   app.js, planning.js, engine.js, xml-js.min.js, le manifeste et les icônes
+   doivent se trouver à la racine du dossier publié.
+3. Avec GitHub Desktop, commit puis push les sources.
+4. Dans GitHub, Settings > Pages, choisis la branche main et le dossier / (root).
+   Ouvre ensuite l'adresse HTTPS affichée par GitHub Pages.
+5. Ouvre l'application sous Chrome puis installe-la depuis le navigateur.
+   Répète sous Vivaldi. Vérifie la mention V1.0 TEST.
+6. LES CLASSEURS, SAUVEGARDES ET EXPORTS ICS NE DOIVENT PAS ETRE PLACES DANS
+   LE DEPOT GITHUB. Garde-les dans tes dossiers locaux autorisés.
+   Seuls les fichiers de l'application doivent être publiés.
+
+PREMIERE UTILISATION
+--------------------
+- Sur Planning : choisis le dossier contenant le classeur Excel du planning.
+  Sur téléphone, exemple Documents/fichiers/source.
+- Clique Actualiser la liste, sélectionne le bon fichier, puis Lire le planning.
+  Les noms de fichiers et d'onglets ne sont pas imposés. Format .xlsx seulement.
+- Dans Onglets et correspondances, vérifie les onglets, les colonnes Date / AM /
+  PM, la première ligne et le nom de l'intervenant. Pour le classeur analysé,
+  Date B, AM C, PM D, première ligne 4. Le nom est normalement détecté.
+  Un onglet à structure non reconnue doit être sélectionné et réglé manuellement.
+  Une paire de colonnes AM/PM par onglet peut être sélectionnée, lorsque détectée.
+  Pour plusieurs intervenants dans un même onglet, traite-les successivement.
+- Sélectionne une année ou renseigne les dates Du/Au. Pour plusieurs années,
+  coche tous les onglets concernés puis clique Afficher le planning.
+- Le calendrier mensuel et le détail des jours ne présentent que les activités
+  incluses dans cette période. Une date sans activité ne génère pas d'événement.
+- Dans Paramètres, les horaires par défaut sont 08:00–12:00 et 13:00–17:00.
+  Le regroupement AM/PM identiques est activé : un événement de 08:00 à 17:00.
+  Désactive-le pour conserver les deux demi-journées séparées. Les heures de
+  Paris sont converties correctement en UTC selon l'heure d'été/d'hiver.
+- Modifie les couleurs de chaque activité : elles restent propres à cet appareil.
+
+EXPORTER LE CALENDRIER
+---------------------
+1. Exports ICS : choisis le dossier des exports.
+2. Paramètres : choisis aussi un dossier de sauvegardes (recommandé).
+3. Reviens sur Exports ICS, clique Actualiser l'aperçu. Vérifie les éléments
+   nouveaux, modifiés, supprimés et inchangés.
+4. Exporte le planning complet ou les nouveaux événements seulement.
+   Le fichier est créé sous un nom unique, relu et contrôlé.
+   Un export réussi met à jour la référence LOCALE de comparaison.
+   Si le dossier de sauvegardes est configuré et autorisé, une sauvegarde JSON
+   accompagne l'export.
+5. Pour le premier essai, crée un calendrier de test séparé dans Infomaniak
+   Calendar. Utilise sa fonction d'import de fichier ICS. Vérifie les dates,
+   horaires et activités. N'importe pas directement dans le calendrier existant.
+   Aide officielle : https://www.infomaniak.com/fr/support/faq
+
+IMPORTANT — PAS DE SYNCHRONISATION DIRECTE
+----------------------------------------
+L'application ne lit pas le calendrier Infomaniak, ne s'y connecte pas et ne
+supprime aucun événement à distance. Le premier aperçu ne connaît pas les
+événements déjà importés auparavant. Les UID sont stables à l'intérieur de cette
+application (intervenant, date, demi-journée), mais les UID de l'ancien export
+peuvent être différents. Ne suppose pas qu'un nouvel import remplacera l'ancien.
+Recréer un calendrier de test séparé est préférable pour vérifier un export
+complet. Le mode « nouveaux » se base uniquement sur ce qui a été exporté
+depuis cet appareil, pas sur ce qui a effectivement été importé sur Infomaniak.
+Si une journée passe de deux demi-journées à une seule, cette modification
+apparaît comme des événements supprimés et un nouvel événement à contrôler.
+Les événements modifiés/supprimés sont signalés ; ils ne sont pas envoyés par le
+mode nouveaux. Une date absente du classeur n'est pas assimilée à une suppression :
+seules les dates effectivement présentes dans la sélection sont comparées.
+Les couleurs personnalisées du planning ne sont pas garanties dans Infomaniak.
+Les réglages et références d'export sont indépendants sur Android/Chrome/Vivaldi.
+Evite d'importer successivement les exports de plusieurs appareils dans le même
+agenda sans vérifier les doublons.
+
+SAUVEGARDES
+-----------
+Le bouton Sauvegarder maintenant produit un fichier JSON dans le dossier
+sélectionné. Il contient les réglages, couleurs, historique et référence des
+événements. Il ne contient pas une copie intégrale du classeur Excel.
+La restauration exige une confirmation et crée une sauvegarde de sécurité.
+Les autorisations/dossiers système restent propres à chaque appareil.
+Le JSON n'est PAS chiffré : conserve-le uniquement dans un espace autorisé.
+Les fichiers source ne sont jamais modifiés. Ne mets pas de données de travail
+dans les archives de code ni sur un dépôt public.
+Limites : 32 Mo par fichier XLSX/ICS, restauration JSON 8 Mo maximum,
+20 000 événements de référence et 100 entrées d'historique au plus ; le stockage
+local du navigateur peut imposer une limite plus faible.
+Sur PWA, utilise Chrome ou Vivaldi avec l'accès aux dossiers autorisé.
+Sur Android, l'application nécessite une version récente d'Android System
+WebView ; elle utilise le sélecteur du système, sans autorisation réseau.
+
+CONTROLES DE DEVELOPPEMENT
+---------------------------
+Les quatre onglets du classeur fourni ont été lus : 949 événements pour la
+période 01/01/2023–31/12/2026, exactement les mêmes dates, horaires et intitulés
+que l'ancien fichier ICS fourni. L'année 2025 n'est couverte que jusqu'à fin
+novembre dans le classeur fourni et les dates ultérieures à 2026 n'ont pas
+d'activité renseignée. Les tests de logique et les flux JavaScript avec accès
+aux fichiers simulés sont réussis. APK non compilé ici ; installation sur
+Android, PWA sur Chrome/Vivaldi et import réel Infomaniak restent à tester.

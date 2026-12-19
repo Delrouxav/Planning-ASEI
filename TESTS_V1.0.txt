@@ -1,0 +1,51 @@
+Résultats Planning ASEI V1.0 TEST — ................ : .../36
+Sur Android / PWA bureau Vivaldi / PWA bureau Chrome, séparément.
+
+1. Installation et démarrage
+[ ] Installation réussie / actualisation cache PWA
+[ ] Affichage V1.0 TEST
+[ ] Démarrage depuis l'icône
+[ ] Autres applications ASEI inchangées
+
+2. Dossiers et lecture
+[ ] Sélection du dossier source
+[ ] Sélection du dossier des exports
+[ ] Sélection du dossier de sauvegardes
+[ ] Dossiers indépendants, conservés après fermeture et redémarrage
+[ ] Réautorisation ou changement de dossier possible
+[ ] Fichier Excel choisi et onglets détectés
+[ ] Choix d'un fichier renommé
+[ ] Choix d'un onglet renommé
+[ ] Modification des colonnes et de la première ligne
+[ ] Nom d'intervenant détecté ou modifiable
+
+3. Planning
+[ ] Sélection de l'année
+[ ] Sélection d'une période personnalisée
+[ ] Sélection de plusieurs onglets (archives comprises)
+[ ] Calendrier mensuel et détail d'une journée corrects
+[ ] Horaires 08:00–12:00 / 13:00–17:00
+[ ] Regroupement AM et PM identiques (08:00–17:00)
+[ ] Horaires personnalisés et option de regroupement mémorisés
+[ ] Couleurs personnalisées mémorisées
+[ ] Aucun événement sur une date sans activité
+[ ] Blocage de lignes identiques contradictoires pour même date/intervenant
+
+4. Exports ICS
+[ ] Aperçu avant premier export
+[ ] Export complet dans le bon dossier
+[ ] Contrôle des 949 événements pour 2023–2026 (classeur de référence)
+[ ] Import du fichier dans un calendrier Infomaniak DE TEST
+[ ] Horaires en été et en hiver corrects dans le calendrier de test
+[ ] Nouvel aperçu identique : événements inchangés
+[ ] Sur une COPIE du classeur : détection d'un ajout, d'une modification
+    et d'une suppression (effacement de l'activité, pas de la date)
+[ ] Export des nouveaux uniquement, sans écrasement
+[ ] Détection du classeur modifié après lecture
+
+5. Sauvegardes et historique
+[ ] Historique des exports correct et conservé
+[ ] Sauvegarde JSON automatique après export si dossier configuré
+[ ] Sauvegarde manuelle et restauration après aperçu et confirmation
+
+Remarques :
